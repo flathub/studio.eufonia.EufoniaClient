@@ -73,9 +73,9 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://eufonia-client.eufonia.studio/api/v2/download?file_type=installer&platform=debian-x86_64&version=4.8.0
+        url: https://eufonia-client.eufonia.studio/api/v2/download?file_type=installer&platform=debian-x86_64&version=4.9.0
         dest-filename: Eufonia-Client.deb
-        sha256: 43bd2a12ab48d38a402724ced0aa30ebc382f8682265b2871eb5ed4833467404
+        sha256: 35e3e8636e4e00cf17fbc24b84220cea4f5b49b2e58837eb77c8fd3b46581eea
         only-arches: [x86_64] #This source is only used on x86_64 Computers
         x-checker-data:
           type: json
